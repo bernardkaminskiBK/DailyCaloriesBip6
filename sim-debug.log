@@ -1,0 +1,52 @@
+=== Simulator Debug Log Started ===
+Timestamp: 2026-09-14T17:32:58.381Z
+
+2026-09-14T17:33:11.508Z [L0]: [firmware_simulator]: simulator opening...
+2026-09-14T17:33:17.360Z [L0]: 9/14 [0]17:33:16.925 I/quickjs SBEngine: js_trigger_gc *****rt->malloc_gc_threshold is now 1329186, malloc_size 886124
+2026-09-14T17:33:18.051Z [L0]: 9/14 [0]17:33:17.614 I/quickjs-libc SBEngine: [jsrt-4.2.0-release.1-402] [2026-09-14T17:33:17.565Z] [jsfwk.debug] [ctx] [-] newCtx{"app":0,"module":0,"appId":1} 
+2026-09-14T17:33:18.153Z [L0]: 9/14 [0]17:33:17.674 I/quickjs-libc SBEngine: [jsrt-4.2.0-release.1-402] [2026-09-14T17:33:17.659Z] [jsfwk.debug] [ctx] [-] ctx{"app":0,"module":0,"appId":1}.apply=addFWListener["[Function bound handle]"]9/14 [0]17:33:17.717 I/quickjs-libc SBEngine: [jsrt-4.2.0-release.1-402] [2026-09-14T17:33:17.710Z] [jsfwk.info ] [framework] [-] framework init 
+2026-09-14T17:33:18.167Z [L0]: 9/14 [0]17:33:17.732 I/quickjs-libc SBEngine: [jsrt-4.2.0-release.1-402] [2026-09-14T17:33:17.723Z] [jsfwk.info ] [framework] [-] framework version => 4.2 
+2026-09-14T17:33:18.181Z [L0]: 9/14 [0]17:33:17.746 I/quickjs-libc SBEngine: [jsrt-4.2.0-release.1-402] [2026-09-14T17:33:17.737Z] [jsfwk.info ] [framework] [-] framework buildDate => 2025-09-19T08:58:30.290Z 
+2026-09-14T17:33:18.198Z [L0]: 9/14 [0]17:33:17.762 I/quickjs-libc SBEngine: [jsrt-4.2.0-release.1-402] [2026-09-14T17:33:17.752Z] [jsfwk.info ] [framework] [-] framework commit => b3cc2d2 
+2026-09-14T17:33:31.873Z [L0]: 9/14 [0]17:33:31.340 I/quickjs-libc SBEngine: [object Object]9/14 [0]17:33:31.438 I/quickjs-libc SBEngine: ----->>>currentquickjs-libc SBEngine: 2 
+2026-09-14T17:33:31.875Z [L0]: 9/14 [0]17:33:31.439 I/quickjs-libc SBEngine: [object Object] 
+2026-09-14T17:33:31.915Z [L0]: 9/14 [0]17:33:31.480 I/quickjs-libc SBEngine: index page.js on init invoke 
+2026-09-14T17:33:36.589Z [L0]: 9/14 [0]17:33:36.155 I/quickjs SBEngine: js_trigger_gc *****rt->malloc_gc_threshold is now 1765445, malloc_size 1412356
+2026-09-14T17:33:36.590Z [L0]: 9/14 [0]17:33:36.156 I/quickjs-libc SBEngine: current filepath: /app.js 
+2026-09-14T17:33:36.826Z [L0]: 9/14 [0]17:33:36.392 I/quickjs-libc SBEngine: app on create invoke 
+2026-09-14T17:33:37.187Z [L0]: 9/14 [0]17:33:36.753 I/quickjs-libc SBEngine: current filepath: /page/index.js 
+2026-09-14T17:33:37.679Z [L0]: 9/14 [0]17:33:37.244 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:37.238Z] [jsfwk.log  ] [daily_calories] [-] Cache loaded: {"Date":"14.09.2026","Protein":146,"Carbohydrates":291,"Fat":105,"Total":2693} 
+2026-09-14T17:33:37.706Z [L0]: [0m9/14 [0]17:33:37.271 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:37.265Z] [jsfwk.log  ] [daily_calories] [-] Status change: Checking... 
+2026-09-14T17:33:37.721Z [L0]: 9/14 [0]17:33:37.286 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:37.279Z] [jsfwk.log  ] [daily_calories] [-] [1] Checking started 
+2026-09-14T17:33:37.738Z [L0]: [0m9/14 [0]17:33:37.303 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:37.296Z] [jsfwk.log  ] [daily_calories] [-] [1] Cached snapshot being preserved: {"Date":"14.09.2026","Protein":146,"Carbohydrates":291,"Fat":105,"Total":2693} 
+2026-09-14T17:33:37.783Z [L0]: 9/14 [0]17:33:37.348 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:37.340Z] [jsfwk.info ] [device-message] [-] shake send 
+2026-09-14T17:33:39.312Z [L0]: 9/14 [0]17:33:38.877 I/quickjs-libc SBEngine: current filepath: /page/index.js 
+2026-09-14T17:33:39.771Z [L0]: 9/14 [0]17:33:39.336 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:39.329Z] [jsfwk.log  ] [daily_calories] [-] Cache loaded: {"Date":"14.09.2026","Protein":146,"Carbohydrates":291,"Fat":105,"Total":2693} 
+2026-09-14T17:33:39.811Z [L0]: [0m9/14 [0]17:33:39.363 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:39.355Z] [jsfwk.log  ] [daily_calories] [-] Status change: Checking...9/14 [0]17:33:39.377 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:39.370Z] [jsfwk.log  ] [daily_calories] [-] [1] Checking started 
+2026-09-14T17:33:39.828Z [L0]: 9/14 [0]17:33:39.393 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:39.386Z] [jsfwk.log  ] [daily_calories] [-] [1] Cached snapshot being preserved: {"Date":"14.09.2026","Protein":146,"Carbohydrates":291,"Fat":105,"Total":2693} 
+2026-09-14T17:33:39.960Z [L0]: 9/14 [0]17:33:39.525 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:39.517Z] [jsfwk.error] [device-message] [-] ble disconnect undefined 
+2026-09-14T17:33:40.072Z [L0]: 9/14 [0]17:33:39.637 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:39.630Z] [jsfwk.log  ] [daily_calories] [-] [1] Error: ble disconnect 
+2026-09-14T17:33:40.103Z [L0]: 9/14 [0]17:33:39.650 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:39.643Z] [jsfwk.log  ] [daily_calories] [-] [1] Refresh failed while cache preserved9/14 [0]17:33:39.667 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:39.661Z] [jsfwk.log  ] [daily_calories] [-] Status change: Refresh failed · cached 
+2026-09-14T17:33:40.124Z [L0]: 9/14 [0]17:33:39.689 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:39.682Z] [jsfwk.log  ] [daily_calories] [-] [1] Request completion/final cleanup 
+2026-09-14T17:33:40.142Z [L0]: 9/14 [0]17:33:39.706 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:39.699Z] [jsfwk.log  ] [daily_calories] [-] [1] Final UI/status state: request=failed, status=Refresh failed · cached, button=Try again, data=14.09.2026 
+2026-09-14T17:33:40.172Z [L0]: 9/14 [0]17:33:39.737 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:39.728Z] [jsfwk.log  ] [daily_calories] [-] [1] Error: ble disconnect 
+2026-09-14T17:33:40.186Z [L0]: 9/14 [0]17:33:39.750 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:39.743Z] [jsfwk.log  ] [daily_calories] [-] [1] Refresh failed while cache preserved 
+2026-09-14T17:33:40.201Z [L0]: 9/14 [0]17:33:39.766 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:39.760Z] [jsfwk.log  ] [daily_calories] [-] Status change: Refresh failed · cached 
+2026-09-14T17:33:40.221Z [L0]: 9/14 [0]17:33:39.786 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:39.779Z] [jsfwk.log  ] [daily_calories] [-] [1] Request completion/final cleanup 
+2026-09-14T17:33:40.237Z [L0]: 9/14 [0]17:33:39.802 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:39.796Z] [jsfwk.log  ] [daily_calories] [-] [1] Final UI/status state: request=failed, status=Refresh failed · cached, button=Try again, data=14.09.2026 
+2026-09-14T17:33:41.007Z [L0]: 9/14 [0]17:33:40.572 I/quickjs-libc SBEngine: current filepath: /page/index.js 
+2026-09-14T17:33:41.466Z [L0]: 9/14 [0]17:33:41.026 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:41.018Z] [jsfwk.log  ] [daily_calories] [-] Cache loaded: {"Date":"14.09.2026","Protein":146,"Carbohydrates":291,"Fat":105,"Total":2693} 
+2026-09-14T17:33:41.493Z [L0]: 9/14 [0]17:33:41.058 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:41.049Z] [jsfwk.log  ] [daily_calories] [-] Status change: Checking... 
+2026-09-14T17:33:41.510Z [L0]: 9/14 [0]17:33:41.074 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:41.066Z] [jsfwk.log  ] [daily_calories] [-] [1] Checking started 
+2026-09-14T17:33:41.533Z [L0]: [0m9/14 [0]17:33:41.097 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:41.088Z] [jsfwk.log  ] [daily_calories] [-] [1] Cached snapshot being preserved: {"Date":"14.09.2026","Protein":146,"Carbohydrates":291,"Fat":105,"Total":2693} 
+2026-09-14T17:33:41.584Z [L0]: 9/14 [0]17:33:41.149 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:41.142Z] [jsfwk.info ] [device-message] [-] shake send 
+2026-09-14T17:33:42.611Z [L0]: [09/14 [0]17:33:42.176 I/quickjs-libc SBEngine: current filepath: /page/index.js 
+2026-09-14T17:33:43.034Z [L0]: 9/14 [0]17:33:42.599 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:42.592Z] [jsfwk.log  ] [daily_calories] [-] Cache loaded: {"Date":"14.09.2026","Protein":146,"Carbohydrates":291,"Fat":105,"Total":2693} 
+2026-09-14T17:33:43.056Z [L0]: 9/14 [0]17:33:42.621 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:42.615Z] [jsfwk.log  ] [daily_calories] [-] Status change: Checking... 
+2026-09-14T17:33:43.082Z [L0]: 9/14 [0]17:33:42.631 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:42.625Z] [jsfwk.log  ] [daily_calories] [-] [1] Checking started9/14 [0]17:33:42.647 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:42.641Z] [jsfwk.log  ] [daily_calories] [-] [1] Cached snapshot being preserved: {"Date":"14.09.2026","Protein":146,"Carbohydrates":291,"Fat":105,"Total":2693} 
+2026-09-14T17:33:56.686Z [L0]: 9/14 [0]17:33:56.251 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:56.245Z] [jsfwk.error] [device-message] [-] ble disconnect undefined 
+2026-09-14T17:33:56.755Z [L0]: 9/14 [0]17:33:56.319 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:56.314Z] [jsfwk.log  ] [daily_calories] [-] [1] Error: ble disconnect 
+2026-09-14T17:33:56.769Z [L0]: 9/14 [0]17:33:56.333 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:56.327Z] [jsfwk.log  ] [daily_calories] [-] [1] Refresh failed while cache preserved 
+2026-09-14T17:33:56.784Z [L0]: 9/14 [0]17:33:56.349 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:56.343Z] [jsfwk.log  ] [daily_calories] [-] Status change: Refresh failed �� cached 
+2026-09-14T17:33:56.799Z [L0]: 9/14 [0]17:33:56.364 I/quickjs-libc SBEngine: [Daily Calories] [2026-09-14T17:33:56.358Z] [jsfwk.log  ] [daily_calories] [-] [1] Request completion/final cleanup 
+2026-09-14T17:38:55.803Z [L0]: [firmware_simulator]: qemu-system-arm: terminating on signal 2
