@@ -1,4 +1,5 @@
 import * as hmUI from "@zos/ui";
+import { resetPageBrightTime, setPageBrightTime } from "@zos/display";
 import { localStorage } from "@zos/storage";
 import { log as Logger } from "@zos/utils";
 import { BasePage } from "@zeppos/zml/base-page";
@@ -10,6 +11,7 @@ import {
 
 const logger = Logger.getLogger("daily_calories");
 const CACHE_KEY = "daily_nutrition_snapshot";
+const REFRESH_BRIGHT_TIME = 2147483000;
 
 function errorMessage(error) {
   if (error && error.message) return error.message;
@@ -147,14 +149,21 @@ Page(
       this.state.requestSequence += 1;
       const requestId = this.state.requestSequence;
       this.setLoading(true);
-      logger.log(`[${requestId}] Checking started`);
-      if (this.state.displayedData) {
-        logger.log(
-          `[${requestId}] Cached snapshot being preserved: ${JSON.stringify(this.state.displayedData)}`
-        );
-      }
 
       try {
+        const brightTimeResult = setPageBrightTime({
+          brightTime: REFRESH_BRIGHT_TIME,
+        });
+        logger.log(
+          `[${requestId}] Screen wake lock ${brightTimeResult === 0 ? "acquired" : `failed (${brightTimeResult})`}`
+        );
+        logger.log(`[${requestId}] Checking started`);
+        if (this.state.displayedData) {
+          logger.log(
+            `[${requestId}] Cached snapshot being preserved: ${JSON.stringify(this.state.displayedData)}`
+          );
+        }
+
         const result = await this.request(
           { method: "GET_TODAY", params: { requestId } },
           { timeout: 20000 }
@@ -190,6 +199,15 @@ Page(
         }
         this.setButtonText("Try again");
       } finally {
+        try {
+          const resetBrightTimeResult = resetPageBrightTime();
+          logger.log(
+            `[${requestId}] Screen wake lock ${resetBrightTimeResult === 0 ? "released" : `release failed (${resetBrightTimeResult})`}`
+          );
+        } catch (error) {
+          logger.log(`[${requestId}] Screen wake lock release error: ${errorMessage(error)}`);
+        }
+
         this.state.loading = false;
         logger.log(`[${requestId}] Request completion/final cleanup`);
         logger.log(
