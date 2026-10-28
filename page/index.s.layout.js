@@ -40,8 +40,8 @@ export const CALORIE_RING = {
 
 export const CALORIE_TEXT = {
   ...centeredText,
-  y: px(88), h: px(70),
-  color: WHITE, text_size: px(54),
+  y: px(98), h: px(70),
+  color: WHITE, text_size: px(40),
   text: "--",
 };
 
