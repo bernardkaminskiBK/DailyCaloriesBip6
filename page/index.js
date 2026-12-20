@@ -193,7 +193,7 @@ Page(
         this.state.requestState = "failed";
         if (this.state.displayedData) {
           logger.log(`[${requestId}] Refresh failed while cache preserved`);
-          this.setStatus("Refresh failed · cached");
+          this.setStatus(`Error: ${message} Refresh failed · cached`);
         } else {
           this.setStatus("Couldn't load data");
         }
